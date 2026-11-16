@@ -10,7 +10,7 @@ Desarrollar las funciones iniciales para registrar y listar supervivientes, así
 
 * Trabajo realizado
 
-Las actividades se distribuyeron entre los integrantes del equipo de acuerdo con lo acordado. No se asignaron formalmente Product Owner ni Scrum Master.
+Las actividades fueron realizadas por el integrante aquien se le asigno esta parte de la practica de acuerdo con lo acordado con el equipo. No se asignaron formalmente Product Owner ni Scrum Master.
 
 * Funcionalidades desarrolladas
 
@@ -59,4 +59,4 @@ Se presenta el avance del Sprint 1 mediante el código desarrollado y las prueba
 
 *  Conclusión
 
-Durante este sprint se desarrollaron las funcionalidades iniciales del refugio, dejando una base para continuar con las siguientes actividades del proyecto.______
+Durante este sprint se desarrollaron las funcionalidades iniciales del refugio, dejando una base para continuar con las siguientes actividades del proyecto.
