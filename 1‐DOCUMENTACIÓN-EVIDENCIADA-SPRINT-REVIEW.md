@@ -10,7 +10,7 @@ Desarrollar las funciones iniciales para registrar y listar supervivientes, así
 
 * Trabajo realizado
 
-Las actividades fueron realizadas por el integrante aquien se le asigno esta parte de la practica de acuerdo con lo acordado con el equipo. No se asignaron formalmente Product Owner ni Scrum Master.
+Las actividades fueron realizadas por la integrante a la que se le asigno esta parte de la practica de acuerdo con lo acordado con el equipo. No se asignó formalmente Product Owner ni Scrum Master.
 
 * Funcionalidades desarrolladas
 
