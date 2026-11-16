@@ -1,6 +1,8 @@
-Sprint Review – Sprint 1
+Documentación de evidencias – Sprint Review 1
 
 Proyecto: Refugio de supervivientes zombi
+Sprint: 1
+Historias contempladas: HU-00 a HU-05
 
 1. Objetivo
 
@@ -8,33 +10,46 @@ Desarrollar las funciones iniciales para registrar y listar supervivientes, así
 
 2. Trabajo realizado
 
-Se trabajaron las historias HU-00 a HU-05. Las actividades se repartieron entre los integrantes del equipo, de acuerdo con lo acordado.
-
-No se asignaron formalmente los roles de Product Owner ni Scrum Master.
+Las actividades se distribuyeron entre los integrantes del equipo de acuerdo con lo acordado. No se asignaron formalmente Product Owner ni Scrum Master.
 
 3. Funcionalidades desarrolladas
 
-- Definición de las estructuras del programa.
-- Registro de supervivientes con memoria dinámica.
+- Estructuras para supervivientes, refugio y recursos.
+- Registro de supervivientes mediante memoria dinámica.
 - Listado de supervivientes.
 - Visualización de recursos.
-- Modificación de recursos con validaciones.
+- Modificación de recursos y validación de cantidades.
 
 4. Evidencias
 
-Se anexan las siguientes capturas:
+Evidencia 1. Estructuras del programa
 
-1. Código fuente con las estructuras.
-2. Función para registrar supervivientes.
-3. Función para listar supervivientes.
-4. Funciones para mostrar y modificar recursos.
-5. Compilación del programa.
-6. Ejecución y resultados de las pruebas.
+[Insertar captura]
+
+Evidencia 2. Registro de supervivientes
+
+[Insertar captura]
+
+Evidencia 3. Listado de supervivientes
+
+[Insertar captura]
+
+Evidencia 4. Administración de recursos
+
+[Insertar captura]
+
+Evidencia 5. Compilación del programa
+
+[Insertar captura]
+
+Evidencia 6. Pruebas de funcionamiento
+
+[Insertar capturas de las pruebas realizadas]
 
 5. Resultado
 
-Se presenta el avance desarrollado durante el Sprint 1 y se muestran las evidencias de las funcionalidades implementadas y probadas.
+Se presenta el avance del Sprint 1 mediante el código desarrollado y las pruebas realizadas. Los resultados se documentan con las evidencias anteriores.
 
 6. Conclusión
 
-Se logró avanzar en las funcionalidades iniciales del refugio. Las evidencias permiten comprobar el trabajo realizado y detectar los aspectos pendientes para el siguiente Sprint.
+Durante este sprint se desarrollaron las funcionalidades iniciales del refugio, dejando una base para continuar con las siguientes actividades del proyecto.______
