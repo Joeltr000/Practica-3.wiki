@@ -1,6 +1,6 @@
 # 🧟‍♂️ Refugio de Supervivientes Zombi
 
-Sistema de gestión y simulación por consola desarrollado en **C**, enfocado en la administración dinámica de memoria, estructuras de datos, manejo seguro de archivos y desarrollo iterativo bajo metodología ágil (**Scrum / Kanban**)[cite: 2, 10].
+Sistema de gestión y simulación por consola desarrollado en **C**, enfocado en la administración dinámica de memoria, estructuras de datos, manejo seguro de archivos y desarrollo iterativo bajo metodología ágil (**Scrum / Kanban**).
 
 ---
 
