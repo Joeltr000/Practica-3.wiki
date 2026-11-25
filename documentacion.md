@@ -7,3 +7,6 @@ Documento de [Documentacion_Sprints_SprintReview.docx](https://github.com/user-a
 Documento de  [Diagramas de flujo.pdf](https://github.com/user-attachments/files/35307780/Diagramas.de.flujo.pdf)
 
 Documentacion psp joel [PSP Regirsto de tiempos.docx](https://github.com/user-attachments/files/35308537/PSP.Regirsto.de.tiempos.docx)
+
+Documentacion psp daniel [psp.docx](https://github.com/user-attachments/files/35394613/psp.docx)
+
